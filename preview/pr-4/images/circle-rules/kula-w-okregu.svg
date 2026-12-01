@@ -1,0 +1,22 @@
+<svg viewBox="0 0 620 250" width="100%" style="max-width: 620px; height: auto;" role="img" aria-label="Okrąg z ośmioma miejscami; strzałka zgodna z ruchem wskazówek zegara pokazuje, jak kula przechodzi od trzymającego krąg przez kolejne osoby.">
+<rect x="0" y="0" width="100%" height="100%" fill="#f1f5f9" rx="10"/>
+  <g fill="none" stroke="currentColor" stroke-width="2" font-family="Helvetica, Arial, sans-serif">
+    <circle cx="310" cy="120" r="85" stroke-dasharray="5 5" stroke-width="1.5"/>
+    <g stroke="#00cdff" fill="#00cdff">
+      <path d="M 385 75 A 85 85 0 0 1 395 120" stroke-width="3" fill="none"/>
+      <path d="M 387 108 l 8 12 -13 3 z" stroke="none"/>
+    </g>
+    <g fill="currentColor" stroke="none" font-size="13" text-anchor="middle">
+      <circle cx="310" cy="35" r="16" stroke="#00cdff" stroke-width="2" fill="none"/>
+      <text x="310" y="12">trzymający krąg (mówi pierwszy i kończy)</text>
+      <circle cx="405" cy="75" r="10" fill="none" stroke="currentColor" stroke-width="2"/>
+      <circle cx="430" cy="155" r="10" fill="none" stroke="currentColor" stroke-width="2"/>
+      <circle cx="370" cy="215" r="10" fill="none" stroke="currentColor" stroke-width="2"/>
+      <circle cx="250" cy="215" r="10" fill="none" stroke="currentColor" stroke-width="2"/>
+      <circle cx="190" cy="155" r="10" fill="none" stroke="currentColor" stroke-width="2"/>
+      <circle cx="215" cy="75" r="10" fill="none" stroke="currentColor" stroke-width="2"/>
+      <text x="310" y="125" fill="#00cdff">kula →</text>
+      <text x="310" y="145" font-size="12">ruch wskazówek zegara</text>
+    </g>
+  </g>
+</svg>
