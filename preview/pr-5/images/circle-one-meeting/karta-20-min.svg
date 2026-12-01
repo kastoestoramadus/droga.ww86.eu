@@ -1,0 +1,14 @@
+<svg viewBox="0 0 620 230" width="100%" style="max-width: 620px; height: auto;" role="img" aria-label="Karta kontrolna do wydruku: krąg w 20 minut. Siedem pozycji z kwadratami do odhaczenia: krzesła w koło, przedmiot w środku, prowadzący pierwszy, jedna runda, cisza przy braku tematu, dwie minuty ciszy, zero decyzji.">
+  <g fill="none" stroke="currentColor" stroke-width="2" font-family="Helvetica, Arial, sans-serif" font-size="13">
+    <rect x="30" y="15" width="560" height="200" stroke="#00cdff"/>
+    <text x="310" y="45" text-anchor="middle" fill="#00cdff" stroke="none" font-size="15">krąg w 20 minut — karta do odhaczenia</text>
+    <g fill="currentColor" stroke="none">
+      <rect x="60" y="70" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="85" y="81">krzesła w koło, jeden przedmiot w środku</text>
+      <rect x="60" y="95" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="85" y="106">prowadzący mówi pierwszy (30 s) i podaje przedmiot</text>
+      <rect x="60" y="120" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="85" y="131">jedno okrążenie, zgodnie ze wskazówkami zegara</text>
+      <rect x="60" y="145" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="85" y="156">bez tematu? podaj dalej w ciszy</text>
+      <rect x="60" y="170" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="85" y="181">2 minuty ciszy, potem „zabieram stąd…"</text>
+      <rect x="60" y="195" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="85" y="206">zero decyzji przy pierwszym podejściu</text>
+    </g>
+  </g>
+</svg>

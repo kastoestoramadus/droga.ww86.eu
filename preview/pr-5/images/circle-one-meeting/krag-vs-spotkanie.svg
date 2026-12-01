@@ -1,0 +1,8 @@
+<svg viewBox="0 0 620 240" width="100%" style="max-width: 620px; height: auto;" role="img" aria-label="Dwie kolumny porównania. Spotkanie firmowe: agenda, najgłośniejszy wygrywa, przerywanie, decyzja spada z góry. Krąg: bez agendy, każdy raz na rundę, nie przerywa się, decyzja dojrzewa do zgody.">
+  <g fill="none" stroke="currentColor" stroke-width="2" font-family="Helvetica, Arial, sans-serif" font-size="12">
+    <rect x="30" y="20" width="250" height="200"/><text x="155" y="45" text-anchor="middle" fill="currentColor" stroke="none">spotkanie „firmowe"</text>
+    <g fill="currentColor" stroke="none" text-anchor="start"><text x="50" y="80">agenda z góry</text><text x="50" y="110">najgłośniejszy wygrywa</text><text x="50" y="140">przerywanie = zaangażowanie</text><text x="50" y="170">decyzja spada z góry</text><text x="50" y="200">notatka dla nieobecnych</text></g>
+    <rect x="330" y="20" width="260" height="200" stroke="#00cdff"/><text x="460" y="45" text-anchor="middle" fill="#00cdff" stroke="none">krąg</text>
+    <g fill="#00cdff" stroke="none" text-anchor="start"><text x="350" y="80">temat rodzi się w kręgu</text><text x="350" y="110">każdy raz na rundę</text><text x="350" y="140">nie przerywa się</text><text x="350" y="170">zgoda zamiast głosowania</text><text x="350" y="200">co w kręgu, zostaje w kręgu</text></g>
+  </g>
+</svg>

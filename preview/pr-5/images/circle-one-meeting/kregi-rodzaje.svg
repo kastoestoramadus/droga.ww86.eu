@@ -1,0 +1,12 @@
+<svg viewBox="0 0 620 200" width="100%" style="max-width: 620px; height: auto;" role="img" aria-label="Trzy okręgi obok siebie: kobiecy, męski i wielki mieszany; pod każdym podpis i liczba miejsc.">
+<rect x="0" y="0" width="100%" height="100%" fill="#f1f5f9" rx="10"/>
+  <g fill="none" stroke="currentColor" stroke-width="2" font-family="Helvetica, Arial, sans-serif">
+    <circle cx="115" cy="80" r="45"/><circle cx="115" cy="80" r="4" fill="currentColor"/>
+    <text x="115" y="150" text-anchor="middle" font-size="13" fill="currentColor" stroke="none">krąg kobiecy</text>
+    <circle cx="310" cy="80" r="45"/><circle cx="310" cy="80" r="4" fill="currentColor"/>
+    <text x="310" y="150" text-anchor="middle" font-size="13" fill="currentColor" stroke="none">krąg męski</text>
+    <circle cx="505" cy="80" r="45"/><circle cx="505" cy="80" r="4" fill="currentColor"/>
+    <text x="505" y="150" text-anchor="middle" font-size="13" fill="currentColor" stroke="none">krąg wielki (mieszany)</text>
+    <text x="310" y="185" text-anchor="middle" font-size="12" fill="currentColor" stroke="none">trzy rodzaje kręgów — bez narzuconego tematu</text>
+  </g>
+</svg>

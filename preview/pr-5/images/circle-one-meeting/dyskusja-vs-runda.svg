@@ -1,0 +1,9 @@
+<svg viewBox="0 0 620 210" width="100%" style="max-width: 620px; height: auto;" role="img" aria-label="Dwa pasma: otwarta dyskusja, gdzie wypowiedzi nachodzą na siebie i przerywają sobie, oraz runda z kulą, gdzie wypowiedzi stoją jedna po drugiej.">
+  <g fill="none" stroke="currentColor" stroke-width="2" font-family="Helvetica, Arial, sans-serif">
+    <text x="15" y="25" font-size="13" fill="currentColor" stroke="none">otwarta dyskusja</text>
+    <g stroke="#888"><rect x="40" y="40" width="120" height="16"/><rect x="130" y="66" width="90" height="16"/><rect x="200" y="40" width="150" height="16"/><rect x="330" y="66" width="70" height="16"/><rect x="380" y="92" width="130" height="16"/></g>
+    <text x="15" y="145" font-size="13" fill="currentColor" stroke="none">runda z kulą</text>
+    <g stroke="#00cdff"><rect x="40" y="158" width="130" height="16"/><rect x="185" y="158" width="90" height="16"/><rect x="290" y="158" width="150" height="16"/><rect x="455" y="158" width="70" height="16"/></g>
+    <text x="605" y="200" text-anchor="end" font-size="12" fill="currentColor" stroke="none">jedna osoba mówi — pozostałe słuchają</text>
+  </g>
+</svg>

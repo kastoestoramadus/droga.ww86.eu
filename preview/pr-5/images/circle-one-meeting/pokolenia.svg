@@ -1,0 +1,11 @@
+<svg viewBox="0 0 620 170" width="100%" style="max-width: 620px; height: auto;" role="img" aria-label="Linia czasu z napisem dzisiaj po lewej i siedmioma pokoleniami po prawej, z asteryskiem i dopiskiem: liczba siedem to późniejsza interpretacja, nie zdanie z Wielkiego Prawa.">
+<rect x="0" y="0" width="100%" height="100%" fill="#f1f5f9" rx="10"/>
+  <g fill="none" stroke="currentColor" stroke-width="2" font-family="Helvetica, Arial, sans-serif">
+    <line x1="40" y1="90" x2="580" y2="90"/>
+    <circle cx="40" cy="90" r="6" fill="#00cdff"/>
+    <text x="40" y="120" font-size="13" fill="currentColor" stroke="none">decyzja dziś</text>
+    <g stroke="currentColor"><line x1="140" y1="84" x2="140" y2="96"/><line x1="240" y1="84" x2="240" y2="96"/><line x1="340" y1="84" x2="340" y2="96"/><line x1="440" y1="84" x2="440" y2="96"/><line x1="540" y1="84" x2="540" y2="96"/></g>
+    <text x="580" y="70" text-anchor="end" font-size="13" fill="currentColor" stroke="none">pokolenia, na które decyzja działa</text>
+    <text x="40" y="150" font-size="12" fill="currentColor" stroke="none">* „dokładnie siedem pokoleń" to interpretacja współczesna, nie cytat z Wielkiego Prawa Pokoju</text>
+  </g>
+</svg>

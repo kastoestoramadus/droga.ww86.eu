@@ -1,0 +1,14 @@
+<svg viewBox="0 0 620 220" width="100%" style="max-width: 620px; height: auto;" role="img" aria-label="Porównanie dwóch ścieżek decyzji. Głosowanie większością: propozycja, głosy za i przeciw, decyzja natychmiast, mniejszość przegrana. Konsensus: propozycja, runda pytań, runda zastrzeżeń, zgoda lub kolejna runda.">
+  <g fill="none" stroke="currentColor" stroke-width="2" font-family="Helvetica, Arial, sans-serif">
+    <text x="15" y="25" font-size="13" fill="currentColor" stroke="none">większość</text>
+    <rect x="40" y="40" width="100" height="34"/><text x="90" y="61" text-anchor="middle" font-size="11" fill="currentColor" stroke="none">propozycja</text>
+    <rect x="170" y="40" width="100" height="34"/><text x="220" y="61" text-anchor="middle" font-size="11" fill="currentColor" stroke="none">głosy 6:4</text>
+    <rect x="300" y="40" width="110" height="34"/><text x="355" y="61" text-anchor="middle" font-size="11" fill="currentColor" stroke="none">decyzja (4 przeciw)</text>
+    <text x="15" y="120" font-size="13" fill="currentColor" stroke="none">konsensus</text>
+    <rect x="40" y="135" width="100" height="34" stroke="#00cdff"/><text x="90" y="156" text-anchor="middle" font-size="11" fill="#00cdff" stroke="none">propozycja</text>
+    <rect x="170" y="135" width="100" height="34" stroke="#00cdff"/><text x="220" y="156" text-anchor="middle" font-size="11" fill="#00cdff" stroke="none">runda pytań</text>
+    <rect x="300" y="135" width="110" height="34" stroke="#00cdff"/><text x="355" y="156" text-anchor="middle" font-size="11" fill="#00cdff" stroke="none">runda zastrzeżeń</text>
+    <rect x="440" y="135" width="150" height="34" stroke="#00cdff"/><text x="515" y="150" text-anchor="middle" font-size="11" fill="#00cdff" stroke="none">zgoda</text><text x="515" y="163" text-anchor="middle" font-size="10" fill="#00cdff" stroke="none">albo kolejna runda</text>
+    <text x="605" y="205" text-anchor="end" font-size="12" fill="currentColor" stroke="none">czas ↔ (konsensus trwa dłużej, nikt nie zostaje poza decyzją)</text>
+  </g>
+</svg>

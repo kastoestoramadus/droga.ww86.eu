@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Droga — all posts</title>
+    <link>https://droga.ww86.eu/en</link>
+    <description>Droga: notes about people, change and what we do together.</description>
+    <language>en</language>
+    <lastBuildDate>Tue, 01 Dec 2026 22:42:07 GMT</lastBuildDate>
+    <atom:link href="https://droga.ww86.eu/en/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>The circle, or one meeting from opening to closing</title>
+      <link>https://droga.ww86.eu/en/blog/the-circle-one-meeting</link>
+      <guid isPermaLink="true">https://droga.ww86.eu/en/blog/the-circle-one-meeting</guid>
+      <description>One circle meeting stage by stage: opening, the round with the sphere, silence, a decision by consensus, closing — with the 22 rules and diagrams.</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>

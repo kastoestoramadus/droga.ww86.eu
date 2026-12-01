@@ -1,0 +1,14 @@
+<svg viewBox="0 0 620 230" width="100%" style="max-width: 620px; height: auto;" role="img" aria-label="Trzy pasma czasu rund. W każdym pasek osób; kropka kuli przesuwa się z osoba 1 do 8 zgodnie ze wskazówkami zegara. Między rundami zaznaczona cisza.">
+<rect x="0" y="0" width="100%" height="100%" fill="#f1f5f9" rx="10"/>
+  <g fill="none" stroke="currentColor" stroke-width="2" font-family="Helvetica, Arial, sans-serif">
+    <text x="15" y="28" font-size="13" fill="currentColor" stroke="none">runda 1</text>
+    <g fill="#00cdff"><circle cx="90" cy="35" r="7"/><circle cx="170" cy="35" r="5" fill="none" stroke="currentColor"/><circle cx="250" cy="35" r="5" fill="none" stroke="currentColor"/><circle cx="330" cy="35" r="5" fill="none" stroke="currentColor"/><circle cx="410" cy="35" r="5" fill="none" stroke="currentColor"/><circle cx="490" cy="35" r="5" fill="none" stroke="currentColor"/><circle cx="570" cy="35" r="5" fill="none" stroke="currentColor"/></g>
+    <text x="15" y="105" font-size="13" fill="currentColor" stroke="none">runda 2</text>
+    <circle cx="170" cy="112" r="7" fill="#00cdff"/><circle cx="250" cy="112" r="5" fill="none" stroke="currentColor"/><circle cx="330" cy="112" r="5" fill="none" stroke="currentColor"/><circle cx="410" cy="112" r="5" fill="none" stroke="currentColor"/><circle cx="490" cy="112" r="5" fill="none" stroke="currentColor"/>
+    <text x="15" y="182" font-size="13" fill="currentColor" stroke="none">runda 3</text>
+    <circle cx="330" cy="189" r="7" fill="#00cdff"/><circle cx="410" cy="189" r="5" fill="none" stroke="currentColor"/><circle cx="490" cy="189" r="5" fill="none" stroke="currentColor"/>
+    <line x1="15" y1="68" x2="605" y2="68" stroke-dasharray="4 6" stroke-width="1.5"/>
+    <line x1="15" y1="145" x2="605" y2="145" stroke-dasharray="4 6" stroke-width="1.5"/>
+    <text x="605" y="220" text-anchor="end" font-size="12" fill="currentColor" stroke="none">wypełniona kropka = kula u tej osoby; przerwy między rundami to cisza</text>
+  </g>
+</svg>
