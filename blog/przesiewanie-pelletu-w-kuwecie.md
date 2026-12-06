@@ -105,7 +105,7 @@ Nie mam potwierdzenia jego bezpieczeństwa. W odsiewie mogą zostać drobiny ka�
 
 ## Powiązane wpisy
 
-## [Od jednego palca do miliona, czyli liczenie na palcach](/blog/liczenie-na-palcach-do-miliona)
+## [Liczenie na palcach do miliona, krok po kroku](/blog/liczenie-na-palcach-do-miliona)
 
 -   [Codzienność](/categories/codzienność)
 -   01 Dec, 2026

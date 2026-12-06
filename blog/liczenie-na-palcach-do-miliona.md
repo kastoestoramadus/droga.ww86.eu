@@ -1,11 +1,11 @@
 ---
-title: "Od jednego palca do miliona, czyli liczenie na palcach"
+title: "Liczenie na palcach do miliona, krok po kroku"
 url: "https://droga.ww86.eu/blog/liczenie-na-palcach-do-miliona"
 description: "Dwie dłonie jako licznik do 35, 1023 i 1 048 575 stanów — pięć etapów z ćwiczeniami i diagramami, od jednego palca do miliona.
 "
 ---
 
-# Od jednego palca do miliona, czyli liczenie na palcach
+# Liczenie na palcach do miliona, krok po kroku
 
 -   [Waldemar Wosiński](/about)
 -   [Codzienność](/categories/codzienność)
@@ -196,8 +196,8 @@ _(dopisek)_ Wspólny mechanizm wszystkich etapów: ręce przestają być dziesi�
 ## Udostępnij :
 
 -   [](https://facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdroga.ww86.eu%2Fblog%2Fliczenie-na-palcach-do-miliona)
--   [](https://twitter.com/intent/tweet/?text=Od+jednego+palca+do+miliona%2C+czyli+liczenie+na+palcach&url=https%3A%2F%2Fdroga.ww86.eu%2Fblog%2Fliczenie-na-palcach-do-miliona)
--   [](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fdroga.ww86.eu%2Fblog%2Fliczenie-na-palcach-do-miliona&title=Od+jednego+palca+do+miliona%2C+czyli+liczenie+na+palcach&summary=Dwie+d%C5%82onie+jako+licznik+do+35%2C+1023+i+1+048+575+stan%C3%B3w+%E2%80%94+pi%C4%99%C4%87+etap%C3%B3w+z+%C4%87wiczeniami+i+diagramami%2C+od+jednego+palca+do+miliona.&source=https%3A%2F%2Fdroga.ww86.eu)
+-   [](https://twitter.com/intent/tweet/?text=Liczenie+na+palcach+do+miliona%2C+krok+po+kroku&url=https%3A%2F%2Fdroga.ww86.eu%2Fblog%2Fliczenie-na-palcach-do-miliona)
+-   [](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fdroga.ww86.eu%2Fblog%2Fliczenie-na-palcach-do-miliona&title=Liczenie+na+palcach+do+miliona%2C+krok+po+kroku&summary=Dwie+d%C5%82onie+jako+licznik+do+35%2C+1023+i+1+048+575+stan%C3%B3w+%E2%80%94+pi%C4%99%C4%87+etap%C3%B3w+z+%C4%87wiczeniami+i+diagramami%2C+od+jednego+palca+do+miliona.&source=https%3A%2F%2Fdroga.ww86.eu)
 -   [](https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fdroga.ww86.eu%2Fblog%2Fliczenie-na-palcach-do-miliona&media=&description=Dwie+d%C5%82onie+jako+licznik+do+35%2C+1023+i+1+048+575+stan%C3%B3w+%E2%80%94+pi%C4%99%C4%87+etap%C3%B3w+z+%C4%87wiczeniami+i+diagramami%2C+od+jednego+palca+do+miliona.)
 
 ## Powiązane wpisy

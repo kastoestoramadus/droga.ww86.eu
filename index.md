@@ -9,7 +9,7 @@ description: "Droga: notatki o ludziach, zmianie i tym, co robimy razem.
 
 Blog Waldemara Wosińskiego: notatki o codziennych obserwacjach, działaniu społecznym i osobistym pisaniu.
 
-## [Od jednego palca do miliona, czyli liczenie na palcach](/blog/liczenie-na-palcach-do-miliona)
+## [Liczenie na palcach do miliona, krok po kroku](/blog/liczenie-na-palcach-do-miliona)
 
 -   [Codzienność](/categories/codzienność)
 -   01 Dec, 2026
