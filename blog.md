@@ -7,6 +7,15 @@ description: "Wszystkie wpisy.
 
 # Wpisy
 
+## [Od jednego palca do miliona, czyli liczenie na palcach](/blog/liczenie-na-palcach-do-miliona)
+
+-   [Codzienność](/categories/codzienność)
+-   01 Dec, 2026
+
+TLDR: Jak dwie dłonie zamienić w licznik do 35, 1023 i 1 048 575 stanów — etapami od jedne
+
+[Czytaj dalej](/blog/liczenie-na-palcach-do-miliona)
+
 ## [GOG, dobra idea to za mało](/blog/gog-chce-wam-kibicowac)
 
 -   [Gry](/categories/gry)
@@ -38,7 +47,7 @@ Zależało mi na niskiej cenie i surowcu drzewnym zamiast \[wydobywanego bentoni
 
 -   [Przyroda (1)](/categories/przyroda)
 -   [Gry (1)](/categories/gry)
--   [Codzienność (1)](/categories/codzienność)
+-   [Codzienność (2)](/categories/codzienność)
 
 ## Tagi
 
@@ -50,6 +59,9 @@ Zależało mi na niskiej cenie i surowcu drzewnym zamiast \[wydobywanego bentoni
 -   [Dome keeper](/tags/dome-keeper)
 -   [Gry bez drm](/tags/gry-bez-drm)
 -   [Kooperacja](/tags/kooperacja)
+-   [Matematyka](/tags/matematyka)
+-   [Systemy liczbowe](/tags/systemy-liczbowe)
+-   [Palce](/tags/palce)
 -   [Kot](/tags/kot)
 -   [Pellet](/tags/pellet)
 -   [Usprawnienia](/tags/usprawnienia)

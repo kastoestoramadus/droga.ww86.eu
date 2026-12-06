@@ -104,3 +104,12 @@ Nie mam potwierdzenia jego bezpieczeństwa. W odsiewie mogą zostać drobiny ka�
 -   [](https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fdroga.ww86.eu%2Fblog%2Fprzesiewanie-pelletu-w-kuwecie&media=&description=Dwie+zwyk%C5%82e+kuwety%2C+dodatkowy+pojemnik+i+siatka+jako+sito.+M%C3%B3j+spos%C3%B3b+na+oddzielanie+ca%C5%82ych+granulek+od+trocin.)
 
 ## Powiązane wpisy
+
+## [Od jednego palca do miliona, czyli liczenie na palcach](/blog/liczenie-na-palcach-do-miliona)
+
+-   [Codzienność](/categories/codzienność)
+-   01 Dec, 2026
+
+TLDR: Jak dwie dłonie zamienić w licznik do 35, 1023 i 1 048 575 stanów — etapami od jedne
+
+[Czytaj dalej](/blog/liczenie-na-palcach-do-miliona)
