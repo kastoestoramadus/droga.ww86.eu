@@ -22,6 +22,8 @@ This file helps language models discover the most useful content on this site.
 
 - [GOG, dobra idea to za mało](https://droga.ww86.eu/blog/gog-chce-wam-kibicowac.md): Wspierałem GOG portfelem dla gier bez DRM, ale w Dome Keeperze od 195 dni nie ma aktualizacji z lokalną kooperacją. Dobra misja nie zastępuje rzetelnej obsługi — proszę o jasny status i plan.
 
+- [Krąg: rozmowa, w której się nie przekonuje](https://droga.ww86.eu/blog/krag-22-zasady.md): Dwa lata na kręgach męskich w Krakowie: 22 zasady i to, co było w nich dla mnie najmniej oczywiste.
+
 - [Liczenie na palcach do miliona, krok po kroku](https://droga.ww86.eu/blog/liczenie-na-palcach-do-miliona.md): Dwie dłonie jako licznik do 35, 1023 i 1 048 575 stanów — pięć etapów z ćwiczeniami i diagramami, od jednego palca do miliona.
 
 - [Pellet w kuwecie: przesiewanie na siatce](https://droga.ww86.eu/blog/przesiewanie-pelletu-w-kuwecie.md): Dwie zwykłe kuwety, dodatkowy pojemnik i siatka jako sito. Mój sposób na oddzielanie całych granulek od trocin.
@@ -69,15 +71,21 @@ This file helps language models discover the most useful content on this site.
 
 - [Gry bez drm](https://droga.ww86.eu/tags/gry-bez-drm.md): Droga: notatki o ludziach, zmianie i tym, co robimy razem.
 
+- [Komunikacja](https://droga.ww86.eu/tags/komunikacja.md): Droga: notatki o ludziach, zmianie i tym, co robimy razem.
+
 - [Kooperacja](https://droga.ww86.eu/tags/kooperacja.md): Droga: notatki o ludziach, zmianie i tym, co robimy razem.
 
 - [Kot](https://droga.ww86.eu/tags/kot.md): Droga: notatki o ludziach, zmianie i tym, co robimy razem.
+
+- [Kręgi](https://droga.ww86.eu/tags/kręgi.md): Droga: notatki o ludziach, zmianie i tym, co robimy razem.
 
 - [Matematyka](https://droga.ww86.eu/tags/matematyka.md): Droga: notatki o ludziach, zmianie i tym, co robimy razem.
 
 - [Palce](https://droga.ww86.eu/tags/palce.md): Droga: notatki o ludziach, zmianie i tym, co robimy razem.
 
 - [Pellet](https://droga.ww86.eu/tags/pellet.md): Droga: notatki o ludziach, zmianie i tym, co robimy razem.
+
+- [Spotkania](https://droga.ww86.eu/tags/spotkania.md): Droga: notatki o ludziach, zmianie i tym, co robimy razem.
 
 - [Systemy liczbowe](https://droga.ww86.eu/tags/systemy-liczbowe.md): Droga: notatki o ludziach, zmianie i tym, co robimy razem.
 

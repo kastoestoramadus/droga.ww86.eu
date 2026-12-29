@@ -202,6 +202,15 @@ _(dopisek)_ Wspólny mechanizm wszystkich etapów: ręce przestają być dziesi�
 
 ## Powiązane wpisy
 
+## [Krąg: rozmowa, w której się nie przekonuje](/blog/krag-22-zasady)
+
+-   [Codzienność](/categories/codzienność)
+-   29 Dec, 2026
+
+Dawno temu przez dwa lata uczęszczałem na krąg męski w Krakowie, a przez pół roku sam go trzymałem. Widziałem, jak mężczyźni
+
+[Czytaj dalej](/blog/krag-22-zasady)
+
 ## [Pellet w kuwecie: przesiewanie na siatce](/blog/przesiewanie-pelletu-w-kuwecie)
 
 -   [Codzienność](/categories/codzienność)

@@ -7,6 +7,15 @@ description: "Wszystkie wpisy.
 
 # Wpisy
 
+## [Krąg: rozmowa, w której się nie przekonuje](/blog/krag-22-zasady)
+
+-   [Codzienność](/categories/codzienność)
+-   29 Dec, 2026
+
+Dawno temu przez dwa lata uczęszczałem na krąg męski w Krakowie, a przez pół roku sam go trzymałem. Widziałem, jak mężczyźni
+
+[Czytaj dalej](/blog/krag-22-zasady)
+
 ## [Liczenie na palcach do miliona, krok po kroku](/blog/liczenie-na-palcach-do-miliona)
 
 -   [Codzienność](/categories/codzienność)
@@ -47,7 +56,7 @@ Zależało mi na niskiej cenie i surowcu drzewnym zamiast \[wydobywanego bentoni
 
 -   [Przyroda (1)](/categories/przyroda)
 -   [Gry (1)](/categories/gry)
--   [Codzienność (2)](/categories/codzienność)
+-   [Codzienność (3)](/categories/codzienność)
 
 ## Tagi
 
@@ -59,6 +68,9 @@ Zależało mi na niskiej cenie i surowcu drzewnym zamiast \[wydobywanego bentoni
 -   [Dome keeper](/tags/dome-keeper)
 -   [Gry bez drm](/tags/gry-bez-drm)
 -   [Kooperacja](/tags/kooperacja)
+-   [Kręgi](/tags/kręgi)
+-   [Spotkania](/tags/spotkania)
+-   [Komunikacja](/tags/komunikacja)
 -   [Matematyka](/tags/matematyka)
 -   [Systemy liczbowe](/tags/systemy-liczbowe)
 -   [Palce](/tags/palce)
