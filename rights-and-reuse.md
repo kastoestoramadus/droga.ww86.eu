@@ -11,6 +11,8 @@ description: "Kogo są teksty i zdjęcia na blogu Droga, co wolno zrobić bez py
 
 Teksty postów i fotografie wykonane przez Waldemara Wosińskiego są jego utworami, a prawa autorskie do nich są zastrzeżone. Kopiowanie, zmienianie i dalsze rozpowszechnianie tych materiałów poza granicami określonymi w prawie wymaga zgody autora.
 
+Nie wyrażamy zgody na wykorzystywanie treści z tego bloga do trenowania modeli AI ani do eksploracji tekstów i danych.
+
 Część materiałów należy do innych uprawnionych i opisujemy to przy nich:
 
 -   zdjęcie produktu PeeWee we wpisie o przesiewaniu pelletu pochodzi z oficjalnej galerii PeeWee International B.V.; jego prawa pozostają przy uprawnionych,
